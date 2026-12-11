@@ -1,0 +1,266 @@
+{
+  "calibration_peaks_mN": [
+    30,
+    40
+  ],
+  "reduced_modulus_GPa": {
+    "FS": 63.18731393158758,
+    "Si": 125.67156658835383,
+    "Al2O3": 213.81578947368422
+  },
+  "median_rmse_nm": {
+    "nominal": 1.3307525587764706,
+    "constant": 0.9332003847561336,
+    "paired": 0.42140592879517397,
+    "repeat": 0.30372643692226464,
+    "matched_peak_paired": 1.2126101432631966
+  },
+  "paired_beats_both_constants": 9,
+  "paired_within_repeat_scatter": 2,
+  "paired_beats_matched_peak": 9,
+  "comparisons": [
+    {
+      "target": "FS",
+      "reference_weights": {
+        "Si": 2.949196145192358,
+        "Al2O3": -1.9491961451923578
+      },
+      "test_peak_mN": 10,
+      "test_repeats": 19,
+      "force_interval_mN": [
+        1,
+        5
+      ],
+      "rmse_nm": {
+        "nominal": 4.39217138025049,
+        "constant": 3.4012245001774173,
+        "paired": 2.7590399110445882,
+        "repeat": 0.3993366467622083,
+        "matched_peak_paired": 3.576225160132975
+      },
+      "single_calibration_peak_mN_to_paired_rmse_nm": {
+        "30": 3.1918896975508257,
+        "40": 2.3420227996927263
+      },
+      "fitted_radius_um": 6.0002987529088125,
+      "fitted_compliance_nm_per_mN": 0.7472819831869552,
+      "nominal_compliance_nm_per_mN": 0.2579720370363216
+    },
+    {
+      "target": "FS",
+      "reference_weights": {
+        "Si": 2.949196145192358,
+        "Al2O3": -1.9491961451923578
+      },
+      "test_peak_mN": 20,
+      "test_repeats": 16,
+      "force_interval_mN": [
+        1,
+        5
+      ],
+      "rmse_nm": {
+        "nominal": 3.471945088706073,
+        "constant": 2.487921044490446,
+        "paired": 1.7927047385629724,
+        "repeat": 0.3829706763445115,
+        "matched_peak_paired": 2.2664639549975396
+      },
+      "single_calibration_peak_mN_to_paired_rmse_nm": {
+        "30": 2.223734681057527,
+        "40": 1.3712824300827828
+      },
+      "fitted_radius_um": 6.0002987529088125,
+      "fitted_compliance_nm_per_mN": 0.7472819831869552,
+      "nominal_compliance_nm_per_mN": 0.2579720370363216
+    },
+    {
+      "target": "FS",
+      "reference_weights": {
+        "Si": 2.949196145192358,
+        "Al2O3": -1.9491961451923578
+      },
+      "test_peak_mN": 20,
+      "test_repeats": 16,
+      "force_interval_mN": [
+        1,
+        15
+      ],
+      "rmse_nm": {
+        "nominal": 4.230362345445216,
+        "constant": 2.657711218066378,
+        "paired": 1.449448079056435,
+        "repeat": 0.3907400179031011,
+        "matched_peak_paired": 1.8724121907992997
+      },
+      "single_calibration_peak_mN_to_paired_rmse_nm": {
+        "30": 1.7613781006577598,
+        "40": 1.0308601203679508
+      },
+      "fitted_radius_um": 5.562070170194666,
+      "fitted_compliance_nm_per_mN": 0.03597907697679798,
+      "nominal_compliance_nm_per_mN": -0.18875977378163422
+    },
+    {
+      "target": "Si",
+      "reference_weights": {
+        "FS": 0.33907544658572586,
+        "Al2O3": 0.6609245534142741
+      },
+      "test_peak_mN": 10,
+      "test_repeats": 18,
+      "force_interval_mN": [
+        1,
+        5
+      ],
+      "rmse_nm": {
+        "nominal": 0.745701612414501,
+        "constant": 0.6660866466976186,
+        "paired": 0.21185005470336857,
+        "repeat": 0.5588996537589461,
+        "matched_peak_paired": 1.2126101432631966
+      },
+      "single_calibration_peak_mN_to_paired_rmse_nm": {
+        "30": 0.3638399613153759,
+        "40": 0.12177702581862739
+      },
+      "fitted_radius_um": 7.067817543576984,
+      "fitted_compliance_nm_per_mN": 1.128362728667746,
+      "nominal_compliance_nm_per_mN": -0.08455926910691816
+    },
+    {
+      "target": "Si",
+      "reference_weights": {
+        "FS": 0.33907544658572586,
+        "Al2O3": 0.6609245534142741
+      },
+      "test_peak_mN": 20,
+      "test_repeats": 18,
+      "force_interval_mN": [
+        1,
+        5
+      ],
+      "rmse_nm": {
+        "nominal": 0.6174100894587848,
+        "constant": 0.5913251256873487,
+        "paired": 0.09222258021441902,
+        "repeat": 0.22531394918041248,
+        "matched_peak_paired": 0.7685022777112415
+      },
+      "single_calibration_peak_mN_to_paired_rmse_nm": {
+        "30": 0.2228799397776642,
+        "40": 0.15323845038280895
+      },
+      "fitted_radius_um": 7.067817543576984,
+      "fitted_compliance_nm_per_mN": 1.128362728667746,
+      "nominal_compliance_nm_per_mN": -0.08455926910691816
+    },
+    {
+      "target": "Si",
+      "reference_weights": {
+        "FS": 0.33907544658572586,
+        "Al2O3": 0.6609245534142741
+      },
+      "test_peak_mN": 20,
+      "test_repeats": 18,
+      "force_interval_mN": [
+        1,
+        15
+      ],
+      "rmse_nm": {
+        "nominal": 0.6468271227085473,
+        "constant": 0.9332003847561336,
+        "paired": 0.3720825683426994,
+        "repeat": 0.26677683474912317,
+        "matched_peak_paired": 0.6348889997878304
+      },
+      "single_calibration_peak_mN_to_paired_rmse_nm": {
+        "30": 0.25904095208012107,
+        "40": 0.697491450636734
+      },
+      "fitted_radius_um": 5.939761732369937,
+      "fitted_compliance_nm_per_mN": 0.18386290655694465,
+      "nominal_compliance_nm_per_mN": -0.2983666106088609
+    },
+    {
+      "target": "Al2O3",
+      "reference_weights": {
+        "FS": -0.5130320016620566,
+        "Si": 1.5130320016620566
+      },
+      "test_peak_mN": 10,
+      "test_repeats": 18,
+      "force_interval_mN": [
+        1,
+        5
+      ],
+      "rmse_nm": {
+        "nominal": 1.3307525587764706,
+        "constant": 0.519307900097157,
+        "paired": 0.40388403585873395,
+        "repeat": 0.3019663930921031,
+        "matched_peak_paired": 1.8347179522972272
+      },
+      "single_calibration_peak_mN_to_paired_rmse_nm": {
+        "30": 0.6288508769639144,
+        "40": 0.17729686396464053
+      },
+      "fitted_radius_um": 6.97153895341895,
+      "fitted_compliance_nm_per_mN": 1.084470526432339,
+      "nominal_compliance_nm_per_mN": -0.23554986490786572
+    },
+    {
+      "target": "Al2O3",
+      "reference_weights": {
+        "FS": -0.5130320016620566,
+        "Si": 1.5130320016620566
+      },
+      "test_peak_mN": 20,
+      "test_repeats": 20,
+      "force_interval_mN": [
+        1,
+        5
+      ],
+      "rmse_nm": {
+        "nominal": 1.3164695860625812,
+        "constant": 0.6782812278502582,
+        "paired": 0.44725397795347777,
+        "repeat": 0.232672839974337,
+        "matched_peak_paired": 1.1627685395272873
+      },
+      "single_calibration_peak_mN_to_paired_rmse_nm": {
+        "30": 0.661094225017235,
+        "40": 0.19942518797774783
+      },
+      "fitted_radius_um": 6.97153895341895,
+      "fitted_compliance_nm_per_mN": 1.084470526432339,
+      "nominal_compliance_nm_per_mN": -0.23554986490786572
+    },
+    {
+      "target": "Al2O3",
+      "reference_weights": {
+        "FS": -0.5130320016620566,
+        "Si": 1.5130320016620566
+      },
+      "test_peak_mN": 20,
+      "test_repeats": 20,
+      "force_interval_mN": [
+        1,
+        15
+      ],
+      "rmse_nm": {
+        "nominal": 2.1197969574827527,
+        "constant": 0.9855816975799376,
+        "paired": 0.42140592879517397,
+        "repeat": 0.30372643692226464,
+        "matched_peak_paired": 0.960607374182199
+      },
+      "single_calibration_peak_mN_to_paired_rmse_nm": {
+        "30": 0.5210950907659713,
+        "40": 0.3973395287084806
+      },
+      "fitted_radius_um": 5.712157326722906,
+      "fitted_compliance_nm_per_mN": 0.0396638640385319,
+      "nominal_compliance_nm_per_mN": -0.3846141581649395
+    }
+  ]
+}

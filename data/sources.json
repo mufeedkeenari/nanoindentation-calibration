@@ -1,0 +1,102 @@
+{
+  "doi": "10.18434/mds2-4051",
+  "version": "1.0.1",
+  "files": [
+    {
+      "material": "FS",
+      "peak_mN": 10,
+      "tests": 19,
+      "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-4051/Dataset%20D_FS-VR23877/VR23877-Sapph_S1-FS_10mN_3-25_dp.xlsx",
+      "bytes": 193213,
+      "sha256": "4db893f8a8c4bcd17b1bcfb4d9ad1fd939bdbf913d4bf0ad7554a388fb279cda"
+    },
+    {
+      "material": "FS",
+      "peak_mN": 20,
+      "tests": 16,
+      "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-4051/Dataset%20D_FS-VR23877/VR23877-Sapph_S1-FS_20mN_3-25_dp.xlsx",
+      "bytes": 229596,
+      "sha256": "ecffcb911e302005e4939a4af8b41cf6492f860176488f3bf12bc2cae3b34dca"
+    },
+    {
+      "material": "FS",
+      "peak_mN": 30,
+      "tests": 19,
+      "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-4051/Dataset%20D_FS-VR23877/VR23877-Sapph_S1-FS_30mN_3-25_dp.xlsx",
+      "bytes": 350977,
+      "sha256": "cc7bc8d52818799b31e492fa6a4c93a9f40e765d9578fdf628c7d94e0f7ba49d"
+    },
+    {
+      "material": "FS",
+      "peak_mN": 40,
+      "tests": 20,
+      "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-4051/Dataset%20D_FS-VR23877/VR23877-Sapph_S1-FS_40mN_3-25_dp.xlsx",
+      "bytes": 453763,
+      "sha256": "aafaf28ef14900d917b65c20f43950ea5f758a2b9233270ba9fac49ddfeba45c"
+    },
+    {
+      "material": "Si",
+      "peak_mN": 10,
+      "tests": 18,
+      "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-4051/Dataset%20E_Si-VR23877/VR23877-Sapph_S1-Si_10mN_3-25_dp.xlsx",
+      "bytes": 177090,
+      "sha256": "50bfae9446babb35878ca201fe3374eccb701d55d81b0f53b7f15fff5087a995"
+    },
+    {
+      "material": "Si",
+      "peak_mN": 20,
+      "tests": 18,
+      "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-4051/Dataset%20E_Si-VR23877/VR23877-Sapph_S1-Si_20mN_3-25_dp.xlsx",
+      "bytes": 257383,
+      "sha256": "f777dcada8176d9bbf32b3bc4cc47a2e1fce43e769f5f4de9e29a11a615e327b"
+    },
+    {
+      "material": "Si",
+      "peak_mN": 30,
+      "tests": 19,
+      "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-4051/Dataset%20E_Si-VR23877/VR23877-Sapph_S1-Si_30mN_3-25_dp.xlsx",
+      "bytes": 351856,
+      "sha256": "c2c0f24c6548997ec007dfdc344eb04df54b9b0ca135b2de2bef68f09e374928"
+    },
+    {
+      "material": "Si",
+      "peak_mN": 40,
+      "tests": 20,
+      "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-4051/Dataset%20E_Si-VR23877/VR23877-Sapph_S1-Si_40mN_3-25_dp.xlsx",
+      "bytes": 453909,
+      "sha256": "284f158f79356e74cf58d2b429804a4745a4effbcc04ba84bdefedf9bc6fedf5"
+    },
+    {
+      "material": "Al2O3",
+      "peak_mN": 10,
+      "tests": 18,
+      "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-4051/Dataset%20F_Al2O3-VR23877/VR23877-Sapph_S1-Al2O3_10mN_3-25_dp.xlsx",
+      "bytes": 197842,
+      "sha256": "100038f49487b22e8f4674d16ec2966d23a380629d2c4a2f69ece27ac9311a28"
+    },
+    {
+      "material": "Al2O3",
+      "peak_mN": 20,
+      "tests": 20,
+      "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-4051/Dataset%20F_Al2O3-VR23877/VR23877-Sapph_S1-Al2O3_20mN_3-25_dp.xlsx",
+      "bytes": 280148,
+      "sha256": "1a7e8059b52f7ec931d9865ca31a54f86f761179f98967fb92eee3d5563fded1"
+    },
+    {
+      "material": "Al2O3",
+      "peak_mN": 30,
+      "tests": 17,
+      "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-4051/Dataset%20F_Al2O3-VR23877/VR23877-Sapph_S1-Al2O3_30mN_3-25_dp.xlsx",
+      "bytes": 315978,
+      "sha256": "c814241628f62d2e7cc780c0d12b73e402d2a5b3c2f81b2f8cbc926fce7db617"
+    },
+    {
+      "material": "Al2O3",
+      "peak_mN": 40,
+      "tests": 20,
+      "url": "https://data.nist.gov/od/ds/ark:/88434/mds2-4051/Dataset%20F_Al2O3-VR23877/VR23877-Sapph_S1-Al2O3_40mN_3-25_dp.xlsx",
+      "bytes": 453690,
+      "sha256": "edb9d54c722b801cd471c382be03983df1f62e990cc7a7ef5ca36aae3cbd5d00"
+    }
+  ]
+}
